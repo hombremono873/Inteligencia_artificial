@@ -1,0 +1,103 @@
+# Ruta Compacta para Convertirme en Desarrollador Profesional de Bots con Gemini y LLMs
+
+## 1. Fundamentos de Modelos de Lenguaje
+- Qué es un LLM y cómo funciona
+- Tokens y tokenización
+- Context window
+- Temperature, top-p, top-k
+- Prompt system vs user
+- Costos por tokens
+- Modelos multimodales
+- Limitaciones (alucinaciones, sesgos)
+
+## 2. Conexión con Gemini API
+- API keys y autenticación
+- SDK vs REST
+- Estructura de una petición
+- Manejo de errores
+- Streaming responses
+- Rate limits
+- Versionado de modelos
+
+## 3. Arquitectura de Chatbots
+- Stateless vs Stateful
+- Manejo de sesiones
+- Arquitectura por capas (UI, Backend, Orquestador, Modelo)
+- Separación de responsabilidades
+- Patrones de diseño (Controller-Service)
+
+## 4. Manejo de Contexto y Memoria
+- Memoria en RAM
+- Memoria persistente (Base de datos)
+- Resumen automático de conversación
+- Ventana deslizante
+- Embeddings
+- Vector stores
+- RAG (Retrieval Augmented Generation)
+
+## 5. Orquestación y Agentes
+- Tool calling
+- Function calling
+- Agentes con herramientas externas
+- Multi-agente
+- Planner + Executor
+
+## 6. Integraciones Externas
+- Email (SMTP / Gmail API)
+- WhatsApp (Twilio / Meta API)
+- Bases de datos (PostgreSQL, MongoDB)
+- Lectura de archivos (PDF, CSV, DOCX)
+- APIs externas
+- Webhooks
+
+## 7. Persistencia y Modelado de Datos
+- Diseño de tablas para chat
+- Usuarios
+- Sesiones
+- Mensajes
+- Logs
+- Auditoría
+
+## 8. Backend Profesional
+- FastAPI o Flask
+- Endpoints REST
+- Async programming
+- Validación de datos
+- Middleware
+- Manejo de concurrencia
+
+## 9. DevOps y Producción
+- Docker
+- Variables de entorno
+- Gestión de secretos
+- Deploy en nube (GCP, AWS, etc.)
+- Logging
+- Monitoreo
+
+## 10. Seguridad en Bots
+- Protección de API keys
+- Sanitización de inputs
+- Control de abuso
+- Rate limiting
+- Protección contra prompt injection
+
+## 11. Optimización y Costos
+- Reducción de tokens
+- Compresión de contexto
+- Caching
+- Respuestas híbridas (reglas + LLM)
+- Selección adecuada de modelo
+
+## 12. Diseño Conversacional Profesional
+- Definición de personalidad del bot
+- UX conversacional
+- Manejo de errores
+- Fallback inteligente
+- Clarificación automática
+
+## 13. Nivel Avanzado
+- Evaluación de calidad del bot
+- Métricas (latencia, costo, precisión)
+- Observabilidad en LLMs
+- Arquitectura multi-tenant
+- Escalabilidad horizontal

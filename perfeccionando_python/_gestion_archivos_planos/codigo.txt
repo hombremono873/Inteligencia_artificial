@@ -1,0 +1,31 @@
+import os
+#Esto es un ejemplo
+def gestionar_punteros():
+    ruta = "/content/data_estructurada.txt"
+    
+    # Preparación del archivo: "HEADER001:Contenido_Importante"
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write("HEADER001:Contenido_Importante")
+
+    with open(ruta, "r", encoding="utf-8") as f:
+        # 1. ¿Dónde estamos al iniciar?
+        print(f"Posición inicial: {f.tell()}") 
+        
+        # 2. Leemos la cabecera (10 caracteres/bytes en este caso)
+        cabecera = f.read(10)
+        print(f"Cabecera leída: {cabecera}")
+        print(f"Posición tras lectura: {f.tell()}") 
+        
+        # 3. Saltamos el separador ':' (está en la posición 9, el puntero está en 10)
+        # Queremos ir directamente a 'Contenido'
+        f.seek(10) 
+        
+        # 4. Leer desde esa posición específica hasta el final
+        cuerpo = f.read()
+        print(f"Cuerpo extraído: {cuerpo}")
+        
+        # 5. Volver al origen sin cerrar el archivo
+        f.seek(0)
+        print(f"De vuelta al byte: {f.tell()} - Primer carácter: {f.read(1)}")
+
+gestionar_punteros()

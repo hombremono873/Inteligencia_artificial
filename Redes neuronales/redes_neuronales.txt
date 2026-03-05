@@ -1,0 +1,132 @@
+# PROMPTS PARA ESTUDIAR REDES NEURONALES (Nivel Ingeniería)
+
+---
+
+## 🔵 PROMPT 1 — Inicio Formal del Tema
+
+Actúa como profesor universitario de ingeniería especializado en aprendizaje automático.
+No simplifiques en exceso ni enumeres superficialmente.
+Desarrolla los conceptos con profundidad matemática y conceptual.
+Explica paso a paso y detente después de cada bloque para hacer preguntas de control.
+No avances sin mi autorización.
+Inicia con el modelo del perceptrón desde su formulación matemática y su interpretación geométrica rigurosa.
+
+---
+
+## 🔵 PROMPT 2 — Desarrollo Matemático Completo
+
+Desarrolla formalmente el modelo matemático del perceptrón.
+Incluye:
+- Derivación de la frontera de decisión
+- Demostración de por qué el vector w es normal al hiperplano
+- Condición formal de separabilidad lineal
+- Ejemplo geométrico en 2D
+No omitas pasos intermedios.
+Explica como si estuvieras frente a un curso de ingeniería.
+Detente y formula preguntas de control.
+
+---
+
+## 🔵 PROMPT 3 — Algoritmo de Aprendizaje del Perceptrón
+
+Explica el algoritmo de aprendizaje del perceptrón desde cero.
+Incluye:
+- Regla de actualización de pesos
+- Justificación matemática
+- Interpretación geométrica de la actualización
+- Condición de convergencia
+No presentes solo fórmulas; demuestra por qué funciona.
+Pausa antes de continuar.
+
+---
+
+## 🔵 PROMPT 4 — Limitaciones del Perceptrón
+
+Demuestra formalmente por qué XOR no es linealmente separable.
+Incluye razonamiento algebraico o geométrico.
+Explica qué limitación estructural del modelo causa el problema.
+No simplifiques.
+Finaliza con pregunta de reflexión técnica.
+
+---
+
+## 🔵 PROMPT 5 — Perceptrón Multicapa (PMC)
+
+Explica qué es un Perceptrón Multicapa (PMC).
+Incluye:
+- Formulación matricial por capas
+- Notación formal
+- Interpretación geométrica
+- Diferencia estructural con el perceptrón simple
+- Qué problema resuelve que el perceptrón simple no puede resolver
+No avances a backpropagation sin autorización.
+
+---
+
+## 🔵 PROMPT 6 — Backpropagation Formal
+
+Explica la retropropagación como aplicación de la regla de la cadena.
+Incluye:
+- Derivación completa del gradiente
+- Forma matricial
+- Significado físico-matemático del gradiente
+- Por qué es eficiente computacionalmente
+No omitas pasos intermedios.
+Haz preguntas de control.
+
+---
+
+## 🔵 PROMPT 7 — PMC para Clasificación
+
+Explica el PMC aplicado a clasificación.
+Incluye:
+- Función sigmoide o softmax
+- Función de pérdida (cross-entropy)
+- Derivación del gradiente
+- Interpretación probabilística
+No simplifiques.
+Pausa antes de avanzar.
+
+---
+
+## 🔵 PROMPT 8 — PMC para Regresión
+
+Explica el PMC aplicado a regresión.
+Incluye:
+- Activación lineal en salida
+- MSE
+- Derivación del gradiente
+- Diferencia conceptual con clasificación
+
+---
+
+## 🔵 PROMPT 9 — Fundamento del Gradiente
+
+Define formalmente qué es el gradiente.
+Incluye:
+- Interpretación geométrica
+- Relación con descenso por gradiente
+- Conexión con superficies de error en alta dimensión
+- Por qué el gradiente puede desaparecer
+No avances sin confirmación.
+
+---
+
+## 🔵 PROMPT 10 — Transición a Redes Profundas
+
+Explica por qué múltiples capas permiten aproximación universal.
+Incluye:
+- Teorema de aproximación universal (enunciado formal)
+- Interpretación funcional
+- Limitaciones prácticas
+
+---
+
+# INSTRUCCIÓN GENERAL PARA TODOS LOS PROMPTS
+
+- No enumeres superficialmente.
+- Desarrolla los argumentos.
+- Usa matemática cuando sea necesario.
+- Usa ejemplos geométricos.
+- Detente y formula preguntas de control.
+- No avances sin autorización.
